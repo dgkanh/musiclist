@@ -1,0 +1,114 @@
+body {
+    background-color: #22221f;
+    color: #ffb91f;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #ffb91f;
+    font-size:150px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #77a9c0;
+    font-size: 14px;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.song-wall {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+
+    list-style: none;
+    padding: 30px;
+    margin: 0;
+}
+
+.song {
+    width: 260px;
+    min-height: 130px;
+    margin-bottom: 90px;
+    padding: 15px;
+
+    text-align: center;
+    line-height: 1.5;
+}
+
+.song-number {
+    display: block;
+    color: #77a9c0;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.song strong {
+    display: block;
+    color: #ffb91f;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.song p {
+    color: #77a9c0;
+    font-size: 14px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.wave1 {
+    transform: rotate(-45deg);
+}
+
+.wave2 {
+    transform: rotate(35deg);
+}
+
+.wave3 {
+    transform: rotate(-25deg);
+}
+
+.wave4 {
+    transform: rotate(50deg);
+}
+
+.wave5 {
+    transform: rotate(-60deg);
+}
+
+.wave6 {
+    transform: rotate(20deg);
+}
+
+.wave7 {
+    transform: rotate(-10deg);
+}
+
+.wave8 {
+    transform: rotate(60deg);
+}
+
+
+footer {
+    color: #77a9c0;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-top: 50px;
+    padding: 30px;
+}
+
